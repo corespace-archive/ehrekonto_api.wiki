@@ -1,0 +1,1 @@
+Welcome to the ehrekonto_api wiki!
